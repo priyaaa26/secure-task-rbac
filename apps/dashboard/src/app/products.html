@@ -1,0 +1,19 @@
+<h2 class="page-title">Products</h2>
+
+<div class="products-grid">
+  <div class="product-card" *ngFor="let product of products">
+    <h3>{{ product.name }}</h3>
+    <p>{{ product.description }}</p>
+
+    <div class="price">
+      ${{ product.price }}
+    </div>
+
+    <a
+      class="btn"
+      [routerLink]="['/products', product.id]"
+    >
+      View Details
+    </a>
+  </div>
+</div>

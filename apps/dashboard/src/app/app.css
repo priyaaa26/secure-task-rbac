@@ -1,0 +1,69 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Full-height layout */
+html,
+body {
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f9fc;
+}
+
+/* App wrapper */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.app-header {
+  background-color: #243b53;
+  color: white;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app-header h1 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Navigation */
+.nav-links a {
+  color: #cfd8dc;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  padding-bottom: 4px;
+}
+
+.nav-links a.active {
+  color: #ffffff;
+  border-bottom: 2px solid #4fc3f7;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* MAIN CONTENT — THIS IS THE KEY */
+.app-main {
+  flex: 1;
+  padding: 32px;
+}
+
+/* Footer */
+.app-footer {
+  background-color: #243b53;
+  color: #cfd8dc;
+  text-align: center;
+  padding: 14px;
+  font-size: 14px;
+}

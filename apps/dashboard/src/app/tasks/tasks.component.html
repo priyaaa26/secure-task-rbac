@@ -1,0 +1,21 @@
+<h2 class="page-title">Tasks</h2>
+
+<div *ngIf="loading">Loading tasks...</div>
+
+<div *ngIf="!loading && tasks.length === 0">
+  No tasks available.
+</div>
+
+<div class="tasks-grid" *ngIf="!loading && tasks.length">
+  <div class="task-card" *ngFor="let task of tasks">
+    <h3>{{ task.title }}</h3>
+    <p>{{ task.description }}</p>
+
+    <span
+      class="status"
+      [ngClass]="task.status"
+    >
+      {{ task.status }}
+    </span>
+  </div>
+</div>
